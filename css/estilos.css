@@ -1,0 +1,586 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #10131a;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+.navbar-nexus {
+    background-color: #171c27;
+    height: 75px;
+    line-height: 75px;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.4);
+}
+
+.navbar-nexus .brand-logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: white;
+}
+
+.navbar-nexus .brand-logo span {
+    color: #168cff;
+}
+
+.navbar-nexus ul a {
+    color: white;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.navbar-nexus ul a:hover {
+    background-color: transparent;
+    color: #168cff;
+}
+
+
+.hero-nexus {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background: linear-gradient(
+        90deg,
+        rgba(16, 19, 26, 0.95),
+        rgba(16, 19, 26, 0.55)
+    ),
+    url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48")
+    center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-content h1 {
+    font-size: 55px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 span {
+    color: #168cff;
+}
+
+.hero-content p {
+    font-size: 19px;
+    color: #dddddd;
+    margin-bottom: 30px;
+}
+
+.btn-nexus {
+    display: inline-block;
+    background-color: #168cff;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-nexus:hover {
+    background-color: #0066cc;
+    color: white;
+}
+
+/* SERVICIOS */
+
+.servicios-nexus {
+    padding: 70px 0;
+    background-color: #10131a;
+}
+
+.servicios-nexus h2 {
+    text-align: center;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.servicios-nexus h2 span {
+    color: #168cff;
+}
+
+.subtitulo-servicios {
+    text-align: center;
+    color: #bbbbbb;
+    margin-bottom: 45px;
+    font-size: 16px;
+}
+
+.servicios-nexus .card {
+    background-color: #1b2230;
+    color: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.servicios-nexus .card-image img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.servicios-nexus .card-title {
+    color: white;
+    font-weight: bold;
+}
+
+.servicios-nexus .card-content p {
+    color: #cccccc;
+    min-height: 65px;
+}
+
+.servicios-nexus .card-action {
+    border-top: 1px solid #30394a;
+}
+
+.servicios-nexus .card-action a {
+    color: #168cff !important;
+    font-weight: bold;
+}
+
+.servicios-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+}
+
+.servicios-row .col {
+    display: flex;
+}
+
+.servicios-row .card {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.servicios-row .card-content {
+    flex-grow: 1;
+}
+
+/* PÁGINA NOSOTROS */
+
+.nosotros-hero {
+    padding: 80px 0;
+    text-align: center;
+    background: linear-gradient(135deg, #171c27, #10131a);
+}
+
+.nosotros-hero h1 {
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.nosotros-hero h1 span {
+    color: #168cff;
+}
+
+.nosotros-hero p {
+    max-width: 800px;
+    margin: 20px auto;
+    color: #cccccc;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.historia-nexus {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.historia-nexus h2 {
+    color: #168cff;
+    font-weight: bold;
+}
+
+.historia-nexus p {
+    color: #cccccc;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 900px;
+    margin: 20px auto;
+}
+
+.valores-nexus {
+    padding: 50px 0;
+}
+
+.valor-card {
+    background: #1b2230;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    min-height: 310px;
+    margin-bottom: 20px;
+}
+
+.valor-card i {
+    font-size: 45px;
+    color: #168cff;
+}
+
+.valor-card h3 {
+    color: white;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.valor-card p {
+    color: #cccccc;
+    line-height: 1.7;
+}
+
+/* PÁGINA DE SERVICIOS */
+
+.servicios-hero {
+    padding: 80px 0;
+    text-align: center;
+    background: linear-gradient(135deg, #171c27, #10131a);
+}
+
+.servicios-hero h1 {
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.servicios-hero h1 span {
+    color: #168cff;
+}
+
+.servicios-hero p {
+    max-width: 800px;
+    margin: 0 auto;
+    color: #cccccc;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* PÁGINA DE CONTACTO */
+
+.contacto-hero {
+    padding: 70px 0;
+    text-align: center;
+    background: linear-gradient(135deg, #171c27, #10131a);
+}
+
+.contacto-hero h1 {
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.contacto-hero p {
+    max-width: 750px;
+    margin: 0 auto;
+    color: #cccccc;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* FORMULARIO */
+
+.contacto-section {
+    padding: 60px 0;
+}
+
+.contacto-card {
+    background-color: #1b2230;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.contacto-card h2 {
+    text-align: center;
+    font-size: 27px;
+    font-weight: bold;
+    margin-bottom: 35px;
+    color: #168cff;
+}
+
+/* CAMPOS DEL FORMULARIO */
+
+.contacto-card .input-field input,
+.contacto-card .input-field textarea {
+    color: white;
+    border-bottom: 1px solid #777 !important;
+    box-shadow: none !important;
+}
+
+.contacto-card .input-field label {
+    color: #bbbbbb;
+}
+
+.contacto-card .input-field input:focus,
+.contacto-card .input-field textarea:focus {
+    border-bottom: 1px solid #168cff !important;
+    box-shadow: 0 1px 0 0 #168cff !important;
+}
+
+.contacto-card .input-field input:focus + label,
+.contacto-card .input-field textarea:focus + label {
+    color: #168cff !important;
+}
+
+.contacto-card .input-field .prefix {
+    color: #168cff;
+}
+
+.contacto-card .input-field .prefix.active {
+    color: #168cff;
+}
+
+/* BOTÓN */
+
+.contacto-card .btn-nexus {
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* MODAL DE INICIO DE SESIÓN */
+
+.modal-nexus {
+    background-color: #1b2230;
+    color: white;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.modal-nexus h4 {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 35px;
+}
+
+.modal-nexus h4 span {
+    color: #168cff;
+}
+
+.modal-nexus .input-field input {
+    color: white;
+    border-bottom: 1px solid #777 !important;
+    box-shadow: none !important;
+}
+
+.modal-nexus .input-field label {
+    color: #bbbbbb;
+}
+
+.modal-nexus .input-field input:focus {
+    border-bottom: 1px solid #168cff !important;
+    box-shadow: 0 1px 0 0 #168cff !important;
+}
+
+.modal-nexus .input-field input:focus + label {
+    color: #168cff !important;
+}
+
+.modal-nexus .input-field .prefix {
+    color: #168cff;
+}
+
+.registro-link {
+    text-align: center;
+    color: #cccccc;
+    margin-top: 25px;
+}
+
+.registro-link a {
+    color: #168cff;
+    font-weight: bold;
+}
+
+/* CARRUSEL DE INSTALACIONES */
+.carrusel-nexus {
+    padding: 70px 0;
+    background-color: #10131a;
+    text-align: center;
+}
+
+.carrusel-nexus h2 {
+    color: white;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.carrusel-nexus h2 span {
+    color: #168cff;
+}
+
+.carrusel-nexus p {
+    color: #cccccc;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.carrusel-nexus .carousel {
+    height: 400px;
+}
+
+.carrusel-nexus .carousel .carousel-item {
+    width: 300px;
+    height: 300px;
+}
+
+.carrusel-nexus .carousel .carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* SITIOS DE INTERÉS */
+.sitios-interes {
+    padding: 70px 0;
+    background-color: #171c27;
+    text-align: center;
+}
+
+.sitios-interes h2 {
+    color: white;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.sitios-interes h2 span {
+    color: #168cff;
+}
+
+.sitios-interes > .container > p {
+    color: #cccccc;
+    margin-bottom: 40px;
+    font-size: 16px;
+}
+
+.sitio-card {
+    background-color: #1b2230;
+    padding: 30px 20px;
+    border-radius: 10px;
+    min-height: 280px;
+    margin-bottom: 20px;
+}
+
+.sitio-card i {
+    color: #168cff;
+    font-size: 45px;
+}
+
+.sitio-card h3 {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.sitio-card p {
+    color: #cccccc;
+    line-height: 1.6;
+    min-height: 65px;
+}
+
+.sitio-card a {
+    display: inline-block;
+    color: #168cff;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* TABLA DE APRENDICES */
+.listado-nexus {
+    padding: 60px 0;
+    background-color: #10131a;
+}
+
+.listado-nexus h2 {
+    text-align: center;
+    color: white;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.listado-nexus h2 span {
+    color: #168cff;
+}
+
+.listado-nexus .subtitulo-servicios {
+    margin-bottom: 40px;
+}
+
+.listado-nexus .responsive-table {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.listado-nexus table {
+    width: 100%;
+    border-collapse: collapse;
+    color: white;
+}
+
+.listado-nexus thead {
+    background-color: #171c27;
+}
+
+.listado-nexus th {
+    color: #168cff;
+    font-size: 15px;
+    padding: 18px 12px;
+}
+
+.listado-nexus td {
+    color: white;
+    font-size: 14px;
+    padding: 16px 12px;
+}
+
+.listado-nexus table.striped > tbody > tr:nth-child(odd) {
+    background-color: #293344;
+}
+
+.listado-nexus table.striped > tbody > tr:nth-child(even) {
+    background-color: #1b2230;
+}
+
+.listado-nexus table.highlight > tbody > tr:hover {
+    background-color: #303d52;
+}
+
+.listado-nexus .btn-nexus {
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* ADAPTACIÓN PARA CELULARES */
+@media screen and (max-width: 600px) {
+
+    .listado-nexus {
+        padding: 40px 0;
+    }
+
+    .listado-nexus h2 {
+        font-size: 27px;
+    }
+
+    .listado-nexus th,
+    .listado-nexus td {
+        padding: 12px 10px;
+        font-size: 12px;
+    }
+
+}
