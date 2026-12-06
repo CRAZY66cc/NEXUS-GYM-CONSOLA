@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NEXUS GYM | Registro</title>
+
+    <!-- Materialize CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+
+    <!-- Material Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <!-- Nuestros estilos -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- BARRA DE NAVEGACIÓN -->
+    <!-- BARRA DE NAVEGACIÓN -->
+<nav class="navbar-nexus">
+    <div class="nav-wrapper container">
+
+        <a href="index.html" class="brand-logo">
+            NEXUS<span>GYM</span>
+        </a>
+
+        <!-- MENÚ PARA COMPUTADORES -->
+        <ul class="right hide-on-med-and-down">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="productos.html">Servicios</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="index.html#login">Iniciar sesión</a></li>
+        </ul>
+
+        <!-- BOTÓN PARA CELULARES -->
+        <a href="#" data-target="menu-movil" class="sidenav-trigger">
+            <i class="material-icons">menu</i>
+        </a>
+
+    </div>
+</nav>
+
+<!-- MENÚ LATERAL PARA CELULARES -->
+<ul class="sidenav" id="menu-movil">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="nosotros.html">Nosotros</a></li>
+    <li><a href="productos.html">Servicios</a></li>
+    <li><a href="contacto.html">Contacto</a></li>
+    <li><a href="index.html#login">Iniciar sesión</a></li>
+</ul>
+
+    <!-- PRESENTACIÓN -->
+    <section class="contacto-hero">
+        <div class="container">
+
+            <h1>ÚNETE A <span>NEXUS GYM</span></h1>
+
+            <p>
+                Crea tu cuenta y comienza a trabajar por
+                tu mejor versión.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- FORMULARIO DE REGISTRO -->
+    <section class="contacto-section">
+        <div class="container">
+
+            <div class="row">
+
+                <div class="col s12 m8 offset-m2">
+
+                    <div class="contacto-card">
+
+                        <h2>CREAR CUENTA</h2>
+
+                        <form id="formularioRegistro">
+
+                            <div class="input-field">
+                                <i class="material-icons prefix">person</i>
+                                <input type="text" id="nombreCompleto" required>
+                                <label for="nombreCompleto">Nombre completo</label>
+                            </div>
+
+                            <div class="input-field">
+                                <i class="material-icons prefix">badge</i>
+                                <input type="text" id="documento" required>
+                                <label for="documento">Número de documento</label>
+                            </div>
+
+                            <div class="input-field">
+                                <i class="material-icons prefix">email</i>
+                                <input type="email" id="correoRegistro" required>
+                                <label for="correoRegistro">Correo electrónico</label>
+                            </div>
+
+                            <div class="input-field">
+                                <i class="material-icons prefix">account_circle</i>
+                                <input type="text" id="usuario" required>
+                                <label for="usuario">Nombre de usuario</label>
+                            </div>
+
+                            <div class="input-field">
+                                <i class="material-icons prefix">lock</i>
+                                <input type="password" id="contrasena" required>
+                                <label for="contrasena">Contraseña</label>
+                            </div>
+
+                            <div class="input-field">
+                                <i class="material-icons prefix">lock_outline</i>
+                                <input type="password" id="confirmarContrasena" required>
+                                <label for="confirmarContrasena">Confirmar contraseña</label>
+                            </div>
+
+                            <button class="btn-nexus" type="submit">
+                                REGISTRARME
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Materialize JavaScript -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+
+    <script src="js/funciones.js"></script>
+
+</body>
+</html>

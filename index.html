@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NEXUS GYM | Inicio</title>
+
+    <!-- Materialize CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+
+    <!-- Material Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <!-- Nuestros estilos -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+<nav class="navbar-nexus">
+    <div class="nav-wrapper container">
+
+        <a href="index.html" class="brand-logo">
+            NEXUS<span>GYM</span>
+        </a>
+
+        <!-- MENÚ PARA COMPUTADORES -->
+<ul class="right hide-on-med-and-down">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="nosotros.html">Nosotros</a></li>
+    <li><a href="productos.html">Servicios</a></li>
+    <li><a href="contacto.html">Contacto</a></li>
+    <li><a class="modal-trigger" href="#login">Iniciar sesión</a></li>
+</ul>
+
+<!-- BOTÓN DEL MENÚ PARA CELULARES -->
+<a href="#" data-target="menu-movil" class="sidenav-trigger">
+    <i class="material-icons">menu</i>
+</a>
+
+    </div>
+</nav>
+
+<!-- MENÚ LATERAL PARA CELULARES -->
+<ul class="sidenav" id="menu-movil">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="nosotros.html">Nosotros</a></li>
+    <li><a href="productos.html">Servicios</a></li>
+    <li><a href="contacto.html">Contacto</a></li>
+    <li><a class="modal-trigger" href="#login">Iniciar sesión</a></li>
+</ul>
+
+<!-- MODAL DE INICIO DE SESIÓN -->
+<div id="login" class="modal modal-nexus">
+
+    <div class="modal-content">
+
+        <h4>INICIAR <span>SESIÓN</span></h4>
+
+        <form id="formularioLogin">
+
+            <div class="input-field">
+                <i class="material-icons prefix">account_circle</i>
+                <input type="text" id="usuarioLogin" required>
+                <label for="usuarioLogin">Nombre de usuario</label>
+            </div>
+
+            <div class="input-field">
+                <i class="material-icons prefix">lock</i>
+                <input type="password" id="contrasenaLogin" required>
+                <label for="contrasenaLogin">Contraseña</label>
+            </div>
+
+            <button type="submit" class="btn-nexus">
+                INGRESAR
+            </button>
+
+        </form>
+
+        <p class="registro-link">
+            ¿No tienes una cuenta?
+            <a href="registro.html">Regístrate aquí</a>
+        </p>
+
+    </div>
+
+</div>
+
+<!-- LISTADO ASIGNADO POR EL INSTRUCTOR -->
+<section id="listadoAprendices" class="listado-nexus" style="display: none;">
+
+    <div class="container">
+
+        <h2>LISTADO DE <span>APRENDICES</span></h2>
+
+        <p class="subtitulo-servicios">
+            Listado de aprendices y proyectos asignados por el instructor.
+        </p>
+
+        <div class="responsive-table">
+
+            <table class="striped highlight centered responsive-table">
+
+                <thead>
+                    <tr>
+                        <th>Documento</th>
+                        <th>Nombre del aprendiz</th>
+                        <th>Proyecto asignado</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1067607521</td>
+                        <td>BROTHERICK ALEJANDRO CORTES</td>
+                        <td>Clínica dental</td>
+                    </tr>
+
+                    <tr>
+                        <td>1035645124</td>
+                        <td>CRISTIAN CAMILO CRUZ CARVAJAL</td>
+                        <td>Gimnasio</td>
+                    </tr>
+
+                    <tr>
+                        <td>1013461666</td>
+                        <td>EMANUEL ZAPATA PEREZ</td>
+                        <td>Servicio técnico o reparaciones a domicilio</td>
+                    </tr>
+
+                    <tr>
+                        <td>1013457371</td>
+                        <td>EMMANUEL GUTIERREZ CHONA</td>
+                        <td>Restaurante</td>
+                    </tr>
+
+                    <tr>
+                        <td>1020113364</td>
+                        <td>JAILER ZAPATA ORTEGA</td>
+                        <td>Alquiler vacacional</td>
+                    </tr>
+
+                    <tr>
+                        <td>5511328</td>
+                        <td>JECKSON JESUS RANGEL RODRIGUEZ</td>
+                        <td>Eventos</td>
+                    </tr>
+
+                    <tr>
+                        <td>1022145898</td>
+                        <td>JHON JANDER CASTRILLON GOMEZ</td>
+                        <td>Escuela de idiomas</td>
+                    </tr>
+
+                    <tr>
+                        <td>1124860790</td>
+                        <td>JOSE RICARDO BERMEO MUÑOZ</td>
+                        <td>Veterinaria</td>
+                    </tr>
+
+                    <tr>
+                        <td>1018236808</td>
+                        <td>JUAN FERNANDO PALACIO PEREZ</td>
+                        <td>Estudio de tatuajes</td>
+                    </tr>
+
+                    <tr>
+                        <td>1037664195</td>
+                        <td>MARIA ISABEL OSORNO TAMAYO</td>
+                        <td>Alquiler de vehículos</td>
+                    </tr>
+
+                    <tr>
+                        <td>1025892390</td>
+                        <td>MATEO CASTAÑO ARANGO</td>
+                        <td>Academia de baile</td>
+                    </tr>
+
+                    <tr>
+                        <td>1024604293</td>
+                        <td>PAOLO ALEXANDER PALMARINI CHARRY</td>
+                        <td>Sala de masajes</td>
+                    </tr>
+
+                    <tr>
+                        <td>1039452298</td>
+                        <td>SEBASTIAN GARIBELLO RAVE</td>
+                        <td>Escuela de conducción</td>
+                    </tr>
+
+                    <tr>
+                        <td>1011399735</td>
+                        <td>SEBASTIAN VELEZ ZAPATA</td>
+                        <td>Venta de colchones</td>
+                    </tr>
+
+                    <tr>
+                        <td>1000033478</td>
+                        <td>YURLEY NATALIA SANDERS MEJIA</td>
+                        <td>Planificador de bodas</td>
+                    </tr>
+
+                    <tr>
+                        <td>1036662062</td>
+                        <td>VANESSA ZAFRA RESTREPO</td>
+                        <td>Venta de vehículos eléctricas</td>
+                    </tr>
+
+                    <tr>
+                        <td>1100395176</td>
+                        <td>YAELIS LUCIA AVILA ARRIETA</td>
+                        <td>Agencia de niñeras</td>
+                    </tr>
+
+                    <tr>
+                        <td>1033488124</td>
+                        <td>ZULEY KARINA EUSSE GUTIERREZ</td>
+                        <td>Biblioteca</td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <div class="center" style="margin-top: 30px;">
+            <a href="registro.html" class="btn-nexus">
+                <i class="material-icons left">person_add</i>
+                REGISTRAR USUARIO
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="hero-nexus">
+
+    <div class="hero-content">
+
+        <h1>SUPERA TUS <span>LÍMITES</span></h1>
+
+        <p>
+            Transforma tu cuerpo, fortalece tu mente
+            y alcanza tu mejor versión.
+        </p>
+
+        <a href="productos.html" class="btn-nexus">
+            CONOCE NUESTROS SERVICIOS
+        </a>
+
+    </div>
+
+</section>
+
+<!-- SECCIÓN DE SERVICIOS -->
+<section class="servicios-nexus">
+
+    <div class="container">
+
+        <h2>NUESTROS <span>SERVICIOS</span></h2>
+
+        <p class="subtitulo-servicios">
+            Encuentra el entrenamiento ideal para alcanzar tus objetivos.
+        </p>
+
+        <div class="row servicios-row">
+
+            <!-- SERVICIO 1 -->
+            <div class="col s12 m4">
+                <div class="card">
+
+                    <div class="card-image">
+                        <img src="img/musculacion.jpg">
+                    </div>
+
+                    <div class="card-content">
+                        <span class="card-title">Musculación</span>
+                        <p>Entrena con equipos profesionales y desarrolla tu fuerza y masa muscular.</p>
+                    </div>
+
+                    <div class="card-action">
+                        <a href="productos.html">Conocer más</a>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- SERVICIO 2 -->
+            <div class="col s12 m4">
+                <div class="card">
+
+                    <div class="card-image">
+                        <img src="img/cardio.jpg">
+                    </div>
+
+                    <div class="card-content">
+                        <span class="card-title">Cardio</span>
+                        <p>Mejora tu resistencia y condición física con nuestros entrenamientos cardiovasculares.</p>
+                    </div>
+
+                    <div class="card-action">
+                        <a href="productos.html">Conocer más</a>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- SERVICIO 3 -->
+            <div class="col s12 m4">
+                <div class="card">
+
+                    <div class="card-image">
+                        <img src="img/entrenamiento.jpg">
+                    </div>
+
+                    <div class="card-content">
+                        <span class="card-title">Entrenamiento personalizado</span>
+                        <p>Recibe orientación y rutinas adaptadas a tus objetivos personales.</p>
+                    </div>
+
+                    <div class="card-action">
+                        <a href="productos.html">Conocer más</a>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- Materialize JavaScript -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+
+    <!-- Nuestros scripts -->
+    <script src="js/funciones.js"></script>
+
+</body>
+</html>

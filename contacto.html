@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NEXUS GYM | Contacto</title>
+
+    <!-- Materialize CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+
+    <!-- Material Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <!-- Nuestros estilos -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- BARRA DE NAVEGACIÓN -->
+    <!-- BARRA DE NAVEGACIÓN -->
+<nav class="navbar-nexus">
+    <div class="nav-wrapper container">
+
+        <a href="index.html" class="brand-logo">
+            NEXUS<span>GYM</span>
+        </a>
+
+        <!-- MENÚ PARA COMPUTADORES -->
+        <ul class="right hide-on-med-and-down">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="productos.html">Servicios</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="index.html#login">Iniciar sesión</a></li>
+        </ul>
+
+        <!-- BOTÓN PARA CELULARES -->
+        <a href="#" data-target="menu-movil" class="sidenav-trigger">
+            <i class="material-icons">menu</i>
+        </a>
+
+    </div>
+</nav>
+
+<!-- MENÚ LATERAL PARA CELULARES -->
+<ul class="sidenav" id="menu-movil">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="nosotros.html">Nosotros</a></li>
+    <li><a href="productos.html">Servicios</a></li>
+    <li><a href="contacto.html">Contacto</a></li>
+    <li><a href="index.html#login">Iniciar sesión</a></li>
+</ul>
+
+    <!-- PRESENTACIÓN DE CONTACTO -->
+    <section class="contacto-hero">
+        <div class="container">
+
+            <h1>CONTÁCTANOS</h1>
+
+            <p>
+                ¿Tienes alguna pregunta o quieres conocer más sobre
+                nuestros servicios? Estamos aquí para ayudarte.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- FORMULARIO DE CONTACTO -->
+    <section class="contacto-section">
+        <div class="container">
+
+            <div class="row">
+
+                <div class="col s12 m8 offset-m2">
+
+                    <div class="contacto-card">
+
+                        <h2>ENVÍANOS UN MENSAJE</h2>
+
+                        <form id="formularioContacto">
+
+                            <!-- NOMBRE -->
+                            <div class="input-field">
+                                <i class="material-icons prefix">person</i>
+                                <input type="text" id="nombre" required>
+                                <label for="nombre">Nombre completo</label>
+                            </div>
+
+                            <!-- CORREO -->
+                            <div class="input-field">
+                                <i class="material-icons prefix">email</i>
+                                <input type="email" id="correo" required>
+                                <label for="correo">Correo electrónico</label>
+                            </div>
+
+                            <!-- TELÉFONO -->
+                            <div class="input-field">
+                                <i class="material-icons prefix">phone</i>
+                                <input type="tel" id="telefono" required>
+                                <label for="telefono">Número de teléfono</label>
+                            </div>
+
+                            <!-- MENSAJE -->
+                            <div class="input-field">
+                                <i class="material-icons prefix">message</i>
+                                <textarea id="mensaje" class="materialize-textarea" required></textarea>
+                                <label for="mensaje">Escribe tu mensaje</label>
+                            </div>
+
+                            <!-- BOTÓN -->
+                            <button class="btn-nexus" type="submit">
+                                ENVIAR MENSAJE
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Materialize JavaScript -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+
+    <!-- Nuestros scripts -->
+    <script src="js/funciones.js"></script>
+
+</body>
+</html>
